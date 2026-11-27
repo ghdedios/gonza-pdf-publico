@@ -1,0 +1,24 @@
+name: Validar mensajes
+on:
+  push:
+    paths: ['mensajes/**', 'fotos/**']
+  pull_request:
+    paths: ['mensajes/**', 'fotos/**']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar mensajes.json
+        run: |
+          set -euo pipefail
+          f=mensajes/mensajes.json
+          jq -e '.version == 1 and (.mensajes | type == "array")' "$f" >/dev/null
+          jq -e '[.mensajes[] | select((.id|type!="string") or (.de|type!="string") or (.para|type!="array") or (.texto|type!="string") or (.texto|length>140))] | length == 0' "$f" >/dev/null
+          jq -e '([.mensajes[].id] | length) == ([.mensajes[].id] | unique | length)' "$f" >/dev/null
+          for p in $(jq -r '.mensajes[].foto // empty' "$f"); do
+            test -f "$p"
+            test "$(stat -c%s "$p")" -le 1572864
+          done
