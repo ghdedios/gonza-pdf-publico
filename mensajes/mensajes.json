@@ -3,10 +3,85 @@
   "mensajes": [
     {
       "id": "2026-11-26-te-quiero",
-      "para": ["todas"],
+      "para": [
+        "todas"
+      ],
       "de": "Gonza",
       "texto": "Abuela, te quiero muchísimo.",
       "creado": "2026-11-26"
+    },
+    {
+      "id": "base-02",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Tu nieto Gonza te quiere.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-03",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Hola abuuu.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-04",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Aca tu nieto te manda un saludo jeje.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-05",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Que lindo estuvo la bomba de tiempoo",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-06",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Que tengas un día hermoso, abuela.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-07",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Si necesitás algo, tocá el botón de ayuda y me avisás.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "base-08",
+      "para": [
+        "todas"
+      ],
+      "de": "Gonza",
+      "texto": "Tu nieto te manda un fuerte abrazo.",
+      "creado": "2026-11-26"
+    },
+    {
+      "id": "cumple-leti",
+      "para": [
+        "leticia"
+      ],
+      "de": "Gonza",
+      "texto": "FELIZ CUMPLE ABUUU!!! TE QUIERO MUCHO! QUE SEA UN GRAN DIA!!",
+      "fechaAnual": "08-04",
+      "creado": "2026-11-27"
     }
   ]
 }
