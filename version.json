@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.0.0/gonza-pdf-1.0.0.apk",
-  "sha256": "1d77246b570c7d20a37c84618b4eccb687c45ec2fe8e1482746b6bf22e43b9b4",
-  "notas": "Primera versión"
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.1.0/gonza-pdf-1.1.0.apk",
+  "sha256": "c1019c162d17d70ca7229b2217870d9228bbcff4607cbe545c1d794e33375ac8",
+  "notas": "Ahora el mensajito de Gonza aparece con un latido y lo podés volver a leer en Mensajes."
 }
