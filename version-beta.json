@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.1.5/gonza-pdf-1.1.5.apk",
-  "sha256": "84329f2194a6cb4cb3c4c3d99a774bc66a1fcc8f20c06a80bd4b83e0dde9a34f",
-  "notas": "El pedido de ayuda ahora llega con la foto de la pantalla."
+  "versionCode": 9,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.2.0/gonza-pdf-1.2.0.apk",
+  "sha256": "75e7af08286ba80f726ca73157d161edf6aaa50f94b5f1f6caa62d16a196371a",
+  "notas": "Tu documento se ve más grande. El botón Volver ahora está abajo."
 }
