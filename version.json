@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.5.0/gonza-pdf-1.5.0.apk",
-  "sha256": "d269a1c12b5709e97719e8f631c7041ddca2118718e6d3ca8f88c83116c7c840",
-  "notas": "Ahora también abre Word, Excel y PowerPoint. Y podés escribir cartas con fotos."
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.6.0/gonza-pdf-1.6.0.apk",
+  "sha256": "2f08e774d9858b1df9cd3ed49fa205d16fefcf3e219074cd0478e26ae26a7c9d",
+  "notas": "Ahora también abre ZIP, con documentos y fotos. Y te cuida: si trae un programa, no lo abre."
 }
