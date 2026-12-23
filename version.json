@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.4.0/gonza-pdf-1.4.0.apk",
-  "sha256": "156c9d5e1d8d6ae0a7b75ae2bbe1d6be63f98e8c8e2d9fdd53fff13ee4d8e16f",
-  "notas": "Ahora todos tus nietos te pueden mandar mensajitos, también con fotos."
+  "versionCode": 12,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.5.0/gonza-pdf-1.5.0.apk",
+  "sha256": "d269a1c12b5709e97719e8f631c7041ddca2118718e6d3ca8f88c83116c7c840",
+  "notas": "Ahora también abre Word, Excel y PowerPoint. Y podés escribir cartas con fotos."
 }
