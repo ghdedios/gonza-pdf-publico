@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.7.0/gonza-pdf-1.7.0.apk",
-  "sha256": "dba9d05838305d43f8c9b185c610cdfde0def1f4d105367071dc82d96861cf45",
-  "notas": "Ahora te lee los documentos en voz alta. Tocá Escuchar y seguí la frase en grande."
+  "versionCode": 15,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.7.1/gonza-pdf-1.7.1.apk",
+  "sha256": "151e8a5c2f12fec84f850a22639dc505c7acfa4809c1a1179017998570129cb1",
+  "notas": "Si algo no anda, ahora Gonza te puede ayudar mejor, aunque esté lejos."
 }
