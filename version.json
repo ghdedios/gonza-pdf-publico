@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.6.0/gonza-pdf-1.6.0.apk",
-  "sha256": "2f08e774d9858b1df9cd3ed49fa205d16fefcf3e219074cd0478e26ae26a7c9d",
-  "notas": "Ahora también abre ZIP, con documentos y fotos. Y te cuida: si trae un programa, no lo abre."
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/ghdedios/gonza-pdf-publico/releases/download/v1.7.0/gonza-pdf-1.7.0.apk",
+  "sha256": "dba9d05838305d43f8c9b185c610cdfde0def1f4d105367071dc82d96861cf45",
+  "notas": "Ahora te lee los documentos en voz alta. Tocá Escuchar y seguí la frase en grande."
 }
